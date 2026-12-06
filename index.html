@@ -154,6 +154,10 @@
   .hero .lede span{ color:var(--champagne); }
   .hero p.body{ max-width:46ch; }
   .hero .cta{ display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+  @media (max-width:520px){
+    .hero .cta .btn, .contact .cta .btn{ width:100%; }
+    .hero .cta, .contact .cta{ flex-direction:column; }
+  }
 
   .gem-wrap{ display:flex; justify-content:center; }
   .gem{ width:min(100%, 380px); height:auto; }
