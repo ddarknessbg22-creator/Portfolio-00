@@ -167,6 +167,7 @@
 
   /* ── services ────────────────────────────────────────────────── */
   .cards{ display:grid; grid-template-columns:repeat(auto-fit, minmax(255px, 1fr)); gap:1px; margin-top:40px; background:var(--line); border:1px solid var(--line); }
+  .cards.single{ grid-template-columns:1fr; max-width:600px; }
   .card{
     background:var(--obsidian); padding:clamp(24px,3.4vw,34px);
     display:flex; flex-direction:column; gap:12px;
@@ -268,7 +269,7 @@
   <div class="wrap bar">
     <a href="#top" class="wordmark">Hamim</a>
     <nav class="nav">
-      <a href="#services">Packages</a>
+      <a href="#services">Package</a>
       <a href="#scope">Scope</a>
       <a href="#proof">Work</a>
       <!-- FIVERR-LINK -->
@@ -286,9 +287,9 @@
         <div class="label"><span class="dot"></span>Android developer · Bangladesh</div>
         <h1>Hamim</h1>
         <p class="lede">Website in. <span>Signed Android app</span> out.</p>
-        <p class="body">I build small Android apps and I test them on real devices. Fixed scope, fixed price from $100, an APK you can install and check yourself before you release anything.</p>
+        <p class="body">I build small Android apps and I test them on real devices. One package, $105, fixed scope &mdash; an APK you can install and check yourself before you release anything.</p>
         <div class="cta">
-          <a class="btn" href="#services">See the packages</a>
+          <a class="btn" href="#services">See the package</a>
           <!-- FIVERR-LINK -->
           <a class="btn ghost" href="https://www.fiverr.com/masterstuido" target="_blank" rel="noopener">Message me on Fiverr</a>
         </div>
@@ -313,15 +314,15 @@
   <!-- ══ SERVICES ══ -->
   <section id="services">
     <div class="wrap">
-      <div class="section-key">/PACKAGES</div>
-      <div class="label"><span class="dot"></span>Three packages, one service</div>
+      <div class="section-key">/PACKAGE</div>
+      <div class="label"><span class="dot"></span>One package, one price</div>
       <h2>What I actually <em>sell</em>.</h2>
-      <p style="max-width:56ch; margin-top:18px;">The same three packages you'll find on my Fiverr gig. Same names, same prices, same delivery times &mdash; no surprises on either side.</p>
+      <p style="max-width:56ch; margin-top:18px;">The same package you'll find on my Fiverr gig. Same price, same delivery time &mdash; no surprises on either side.</p>
 
-      <div class="cards">
+      <div class="cards single">
 
         <article class="card">
-          <div class="num">Basic</div>
+          <div class="num">The only package</div>
           <h3>Website to App</h3>
           <p>Send me a URL. You get an installable Android app built around it.</p>
           <ul>
@@ -330,37 +331,9 @@
             <li>Offline page when there's no signal</li>
             <li>External links open in the real browser</li>
             <li>Signed APK + full source project</li>
-            <li>1 revision</li>
+            <li>Revisions included &mdash; tell me what to change</li>
           </ul>
-          <div class="price">$100 &middot; 3 days<small>Fiverr's category minimum &mdash; source code and a real-device test included.</small></div>
-        </article>
-
-        <article class="card">
-          <div class="num">Standard</div>
-          <h3>App + Icon Set</h3>
-          <p>Everything in Basic, for people who don't have an icon yet.</p>
-          <ul>
-            <li>Everything in Basic</li>
-            <li>2 app icon concepts to choose from</li>
-            <li>Dark-mode splash screen</li>
-            <li>Signed APK + full source project</li>
-            <li>2 revisions</li>
-          </ul>
-          <div class="price">$125 &middot; 3 days<small>The icon is the part buyers judge first.</small></div>
-        </article>
-
-        <article class="card">
-          <div class="num">Premium</div>
-          <h3>App + Test Report</h3>
-          <p>Everything in Standard, plus proof it works before you ship it.</p>
-          <ul>
-            <li>Everything in Standard</li>
-            <li>Written test report on a real device</li>
-            <li>Screenshots of every screen</li>
-            <li>Findings listed and fixed before delivery</li>
-            <li>3 revisions</li>
-          </ul>
-          <div class="price">$150 &middot; 4 days<small>You get the evidence, not just my word.</small></div>
+          <div class="price">$105 &middot; 3 days<small>No tiers, no upsell to unlock files you already paid for.</small></div>
         </article>
 
       </div>
@@ -476,7 +449,7 @@
       <div class="cta">
         <!-- FIVERR-LINK -->
         <a class="btn" href="https://www.fiverr.com/masterstuido" target="_blank" rel="noopener">Message me on Fiverr</a>
-        <a class="btn ghost" href="#services">See the packages again</a>
+        <a class="btn ghost" href="#services">See the package again</a>
       </div>
       <p style="margin-top:24px; font-size:13px;">All orders and messages happen on Fiverr — that's what protects both of us.</p>
     </div>
